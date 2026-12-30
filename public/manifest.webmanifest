@@ -6,6 +6,10 @@
   "background_color": "#ffffff",
   "theme_color": "#0f766e",
   "icons": [
-    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "/Cheerful%20Neon%20Robot%20VS%20Mascot.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
