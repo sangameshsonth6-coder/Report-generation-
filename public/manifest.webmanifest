@@ -1,6 +1,6 @@
 {
-  "name": "Report PDF Generator",
-  "short_name": "Report PDF",
+  "name": "Mobile App",
+  "short_name": "App",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
