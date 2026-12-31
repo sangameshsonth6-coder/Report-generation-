@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './App.css';
+import InstallButton from './src/InstallButton';
 
 const API_BASE_URL = (
   import.meta.env.VITE_API_URL || 'https://report-87re.onrender.com'
@@ -74,6 +75,8 @@ export default function App() {
   return (
     <div className="page">
       <main className="card">
+        <InstallButton />
+
         <div className="header">
           <h1>Report PDF Generator</h1>
           <p>Enter the report details below to generate and download a formatted PDF.</p>
